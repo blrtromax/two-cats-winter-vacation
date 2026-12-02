@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Отпуск, декабрь 2026</name>
+<description>Слои: Жильё, Забеги, Аутлеты, Интересности, Ярмарки, Старт маршрутов. Стили: цвет + иконка на категорию. После правок — переимпортировать в Google My Maps (источник правды = этот KML).</description>
+
+<!-- KML color = aabbggrr. Icons: maps.google.com/mapfiles/kml/shapes -->
+<Style id="style-zhilye">
+  <IconStyle>
+    <color>ffd18802</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+<!-- Runner stand-in: hiker (closest reliable on-foot icon in KML shapes) -->
+<Style id="style-zabegi">
+  <IconStyle>
+    <color>ff0052ff</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/hiker.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+<Style id="style-autlety">
+  <IconStyle>
+    <color>ffb0279c</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/shopping.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+<Style id="style-interesnosti">
+  <IconStyle>
+    <color>ff589d0f</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+<!-- Christmas-tree / park-tree shape (standard KML shapes; My Maps may remap on import) -->
+<Style id="style-yarmarki">
+  <IconStyle>
+    <color>ff327d2e</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+<!-- Trail starts: orange + trail icon (distinct from green camera / red hiker) -->
+<Style id="style-start-marshrutov">
+  <IconStyle>
+    <color>ff1478ff</color>
+    <scale>1.1</scale>
+    <Icon>
+      <href>http://maps.google.com/mapfiles/kml/shapes/trail.png</href>
+    </Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
+
+<Folder><name>Жильё</name>
+<Placemark>
+<name>TWILL Apartments (Брно) 3→4 дек</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€46,86 · Brno (центр приблизительно — уточнить при открытии Booking)<br/><a href="https://www.booking.com/Share-asBEih">https://www.booking.com/Share-asBEih</a>]]></description>
+<Point><coordinates>16.606837,49.19506,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Agriturismo Al Botteniga (Тревизо) 4→5 дек</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€81,92 · район Via Botteniga / Santa Maria del Rovere<br/><a href="https://www.booking.com/Share-pEY0kE">https://www.booking.com/Share-pEY0kE</a>]]></description>
+<Point><coordinates>12.2430824,45.6755566,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>B&amp;B Casa Francesca (Alano di Piave) 5→7 дек</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€178<br/><a href="https://www.booking.com/Share-B1DeQIM">https://www.booking.com/Share-B1DeQIM</a>]]></description>
+<Point><coordinates>11.907584,45.9072691,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TBD — зона Больцано 39100 (7→9 дек) · выбираем</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[Жильё ещё выбираем · ориентир CAP 39100 / центр Больцано (не конкретный объект)<br/>Ночи пн 7 → ср 9 дек · база для Seiser Alm / Старт маршрутов · ~2 ч от Vidor]]></description>
+<Point><coordinates>11.3547743,46.4981372,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Зальцбург — Vogelweiderhof Rooms (9→10 дек)</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€109,52 (завтрак включён) · парковка бесплатно · Vogelweiderstraße 93a, Schallmoos, 5020 Salzburg, Austria<br/>Ночь ср 9 → чт 10 дек · выезд утром 9-го из зоны Больцано · ~4 ч<br/><a href="https://www.booking.com/Share-9XbRDm">https://www.booking.com/Share-9XbRDm</a>]]></description>
+<Point><coordinates>13.0527427,47.8194989,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Прага — Jana Masaryka 49 (10→11 дек)</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€72 (завтрак включён) · парковка на месте +€12 · Jana Masaryka 49, Prague 12000, Czechia<br/>Ночь чт 10 → пт 11 дек · ~4 ч от Зальцбурга<br/><a href="https://www.booking.com/Share-G3RmDWt">https://www.booking.com/Share-G3RmDWt</a>]]></description>
+<Point><coordinates>14.4410002,50.0728263,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Żywiec — Osiedle 700-lecia 30/1 (11→13 дек)</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[567 PLN / оплачено 432,62 BYN · Osiedle 700-lecia 30/1, 34-300 Żywiec<br/>пт 11 → вс 13 дек (2 ночи) · 4 чел. с Витой и Максом · parkrun 12-го · утро 13-го — к Rabka<br/><a href="https://www.booking.com/Share-f288bV">https://www.booking.com/Share-f288bV</a>]]></description>
+<Point><coordinates>19.2120367,49.6812121,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Вроцлав — у Виты и Макса (даты TBD, после 13 дек)</name>
+<styleUrl>#style-zhilye</styleUrl>
+<description><![CDATA[€0 · Byczyńska 19, 51-503 Wrocław, Poland · у Виты и Макса<br/>Даты остановки TBD · после Rabka 13 дек]]></description>
+<Point><coordinates>17.1278119,51.1195356,0</coordinates></Point>
+</Placemark>
+</Folder>
+
+<Folder><name>Забеги</name>
+<Placemark>
+<name>parkrun Treviso — Parco dello Storga</name>
+<styleUrl>#style-zabegi</styleUrl>
+<description><![CDATA[сб 5 дек 09:00 · старт: Parco dello Storga, Via Cal di Breda, 130, 31100 Treviso TV<br/><a href="https://www.parkrun.it/treviso/">https://www.parkrun.it/treviso/</a>]]></description>
+<Point><coordinates>12.2704194,45.6945296,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Expo Village / Piazzale Capitello, Vidor — start packs</name>
+<styleUrl>#style-zabegi</styleUrl>
+<description><![CDATA[сб 5 дек 10:00–20:00 · выдача номеров Prosecco Run<br/><a href="https://www.prosecco.run/en/festival/">https://www.prosecco.run/en/festival/</a>]]></description>
+<Point><coordinates>12.0451714,45.8584898,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>La Tordera Winery — старт гонки</name>
+<styleUrl>#style-zabegi</styleUrl>
+<description><![CDATA[via Alné Bosco 23, 31020 Vidor · вс 6 дек 09:45 · Prosecco Run<br/><a href="https://www.prosecco.run/en/half-marathon/">https://www.prosecco.run/en/half-marathon/</a>]]></description>
+<Point><coordinates>12.0517683,45.8627994,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>parkrun Żywiec — Park Zamkowy (12 дек)</name>
+<styleUrl>#style-zabegi</styleUrl>
+<description><![CDATA[ЗАПЛАНИРОВАНО · сб 12 дек 2026, утро<br/>ul. Zamkowa 2, 34-300 Żywiec · Park Zamkowy<br/>Ночи 11→13 в Żywiec · Osiedle 700-lecia 30/1<br/><a href="https://www.parkrun.pl/parkzamkowywzywcu/">https://www.parkrun.pl/parkzamkowywzywcu/</a>]]></description>
+<Point><coordinates>19.1997940,49.6881444,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Perły Małopolski Rabka-Zdrój — Amfiteatr (13 дек)</name>
+<styleUrl>#style-zabegi</styleUrl>
+<description><![CDATA[ЗАПЛАНИРОВАНО · вс 13 дек 2026, старт 11:00<br/>Amfiteatr w Rabce-Zdrój, ul. Chopina 17<br/>Дистанции 20,1 / 14,1 / 7,5 км<br/><a href="https://perlymalopolski.pl/rabka-zdroj/">https://perlymalopolski.pl/rabka-zdroj/</a>]]></description>
+<Point><coordinates>19.9649799,49.6093543,0</coordinates></Point>
+</Placemark>
+</Folder>
+
+<Folder><name>Аутлеты</name>
+<Placemark>
+<name>Noventa di Piave Designer Outlet</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[Via Marco Polo 1, 30020 Noventa di Piave (VE)<br/><a href="https://www.mcarthurglen.com/en/outlets/it/designer-outlet-noventa-di-piave/">https://www.mcarthurglen.com/en/outlets/it/designer-outlet-noventa-di-piave/</a>]]></description>
+<Point><coordinates>12.5348885,45.6712998,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Palmanova Designer Village</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[SP 126 Km 1,6, 33041 Joannis di Aiello del Friuli (UD)<br/><a href="https://www.palmanovadesignervillage.com/en/">https://www.palmanovadesignervillage.com/en/</a>]]></description>
+<Point><coordinates>13.3427074,45.8852341,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Salewa Outlet Verona (Sona)</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[Via Molina 18, 37060 Sona (VR)<br/><a href="https://www.salewa.com/it-it/salewa-outlet-verona-sona">https://www.salewa.com/it-it/salewa-outlet-verona-sona</a>]]></description>
+<Point><coordinates>10.8379244,45.4452172,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Franciacorta Designer Village</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[Piazza Cascina Moie 1/2, 25050 Rodengo Saiano (BS)<br/><a href="https://www.franciacortadesignervillage.com/en/">https://www.franciacortadesignervillage.com/en/</a>]]></description>
+<Point><coordinates>10.1194787,45.5777612,0</coordinates></Point>
+</Placemark>
+</Folder>
+
+<Folder><name>Интересности</name>
+<Placemark>
+<name>Альпе-ди-Сьюзи / Seiser Alm</name>
+<styleUrl>#style-interesnosti</styleUrl>
+<description><![CDATA[База 7–9 дек у Больцано 39100 · зимние прогулки / лёгкий трекинг<br/>Старты троп — слой «Старт маршрутов»]]></description>
+<Point><coordinates>11.6247091,46.531056,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Вроцлав (Wrocław) — обратный путь</name>
+<styleUrl>#style-interesnosti</styleUrl>
+<description><![CDATA[после 13 дек · даты ночёвок TBD]]></description>
+<Point><coordinates>17.0326689,51.1089776,0</coordinates></Point>
+</Placemark>
+</Folder>
+
+<Folder><name>Ярмарки</name>
+<Placemark>
+<name>Больцано — Piazza Walther</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Рождественская ярмарка · Piazza Walther (Южный Тироль). Кандидат ближе к северной Италии / маршруту.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
+<Point><coordinates>11.3547743,46.4981372,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Вена — у Ратуши (Friedrich-Schmidt-Platz)</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Ярмарка у Ратуши · каток, глювайн. Кандидат, если маршрут заденет Австрию.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
+<Point><coordinates>16.3555727,48.2107013,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Нюрнберг — Christkindlesmarkt (Hauptmarkt)</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Christkindlesmarkt на Hauptmarkt. Кандидат на северном/обратном плече (через DE).<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
+<Point><coordinates>11.0772703,49.4536843,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Прага — Староместская площадь</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Ярмарка на Староместской площади у Ратуши. Логичный кандидат по дороге к/мимо Вроцлава.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
+<Point><coordinates>14.4209714,50.0874453,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Будапешт — Vörösmarty tér</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Ярмарка на площади Vörösmarty. Дальше от якоря, но в топе статьи / кандидатах.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
+<Point><coordinates>19.0504065,47.4963706,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Вроцлав — Jarmark Bożonarodzeniowy (Rynek)</name>
+<styleUrl>#style-yarmarki</styleUrl>
+<description><![CDATA[Wrocławski Jarmark Bożonarodzeniowy · Rynek (+ Plac Solny, Świdnicka, Oławska)<br/>Сезон 2026/27: 20 ноя 2026 – 7 янв 2027 · обычно 10:00–21:00<br/>Закрыто: 24–25 дек 2026, 1 янв 2027 · 26 дек с 13:00<br/><a href="https://www.wroclaw.pl/go/wydarzenia/eventy/1417327-jarmark-bozonarodzeniowy-2026">wroclaw.pl</a> · <a href="https://www.jarmarkbozonarodzeniowy.com/kontakt">jarmarkbozonarodzeniowy.com</a>]]></description>
+<Point><coordinates>17.0306757,51.1100490,0</coordinates></Point>
+</Placemark>
+</Folder>
+
+<Folder><name>Старт маршрутов</name>
+<Placemark>
+<name>Compatsch / Compaccio — верх канатки Seiser Alm</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Старт прогулок по плато Альпе-ди-Сьюзи. Канатка Alpe di Siusi Cable Car из Зайс поднимает сюда (~15 мин). AWD t=436984.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>11.6170037,46.5423625,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Saltria — хаб троп на Seiser Alm</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Ориентир на плато: отсюда расходятся пешеходные тропы (маршрут Compatsch → Saltria и дальше). AWD t=436984.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>11.6686254,46.5325863,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Плётцвизе / Prato Piazza — верхний паркинг</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Старт зимнего хайка Плётцвизе → Dürrensteinhütte → Monte Specie. Зимой обычно шатл от нижней парковки у Brückele. AWD t=438760.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>12.1751391,46.6567017,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Brückele — нижняя парковка / шатл на Плётцвизе</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Ориентир нижней парковки Zufahrt Plätzwiese (Alpin Natur Hotel / Gasthof Brückele); зимой отсюда шатл на верхний паркинг. AWD t=438760.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>12.1501601,46.6778916,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Malga Zannes / Parkplatz Zannes — старт Val di Funes</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Парковка ближе к цели: старт к Rifugio Odle / Geisleralm и Cinema delle Odle. AWD t=440395.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>11.7670682,46.6356008,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Ranui — альтернативный старт Val di Funes</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Парковка в конце Santa Maddalena / район Ranui — альтернативный старт того же зимнего маршрута к Odle. AWD t=440395.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>11.7258170,46.6357468,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Parkplatz Fischleinbodenhütte — старт Val Fiscalina</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Старт к Fondovalle и тропам 103/104 в сторону Tre Cime (зимний хайкинг; кошки/снегоступы по условиям). AWD t=440394.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<Point><coordinates>12.3536702,46.6665314,0</coordinates></Point>
+</Placemark>
+</Folder>
+</Document>
+</kml>
