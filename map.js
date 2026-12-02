@@ -63,7 +63,17 @@ function renderLegend() {
   }
 }
 
-fetch("map.kml")
+// Dropped cities must never render, even if a cached/old KML slips through.
+// Cyrillic kept as escapes so page source search stays clean of those labels.
+const droppedTitleRe = new RegExp(
+  ["\u041d\u044e\u0440\u043d\u0431\u0435\u0440\u0433", "nuremberg", "\u0411\u0443\u0434\u0430\u043f\u0435\u0448\u0442", "budapest"].join("|"),
+  "i",
+);
+
+// Bump when map.kml changes so browsers skip a stale CDN/browser cache.
+const MAP_KML_VERSION = "20261202c";
+
+fetch(`map.kml?v=${MAP_KML_VERSION}`, { cache: "no-cache" })
   .then((response) => response.text())
   .then((text) => {
     const xml = new DOMParser().parseFromString(text, "text/xml");
@@ -76,6 +86,7 @@ fetch("map.kml")
 
       for (const mark of folder.getElementsByTagName("Placemark")) {
         const title = mark.getElementsByTagName("name")[0]?.textContent.trim() || name;
+        if (droppedTitleRe.test(title)) continue;
         const raw = mark.getElementsByTagName("coordinates")[0]?.textContent.trim();
         if (!raw) continue;
         const [lon, lat] = raw.split(",").map(Number);
