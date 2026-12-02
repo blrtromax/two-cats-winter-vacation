@@ -178,6 +178,12 @@
 <description><![CDATA[Piazza Cascina Moie 1/2, 25050 Rodengo Saiano (BS)<br/><a href="https://www.franciacortadesignervillage.com/en/">https://www.franciacortadesignervillage.com/en/</a>]]></description>
 <Point><coordinates>10.1194787,45.5777612,0</coordinates></Point>
 </Placemark>
+<Placemark>
+<name>Wrocław Fashion Outlet</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[Graniczna 2, 54-610 Wrocław<br/><a href="https://www.wroclawfashionoutlet.com/en">https://www.wroclawfashionoutlet.com/en</a>]]></description>
+<Point><coordinates>16.9461538,51.1073172,0</coordinates></Point>
+</Placemark>
 </Folder>
 
 <Folder><name>Интересности</name>
@@ -209,22 +215,10 @@
 <Point><coordinates>16.3555727,48.2107013,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>Нюрнберг — Christkindlesmarkt (Hauptmarkt)</name>
-<styleUrl>#style-yarmarki</styleUrl>
-<description><![CDATA[Christkindlesmarkt на Hauptmarkt. Кандидат на северном/обратном плече (через DE).<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
-<Point><coordinates>11.0772703,49.4536843,0</coordinates></Point>
-</Placemark>
-<Placemark>
 <name>Прага — Староместская площадь</name>
 <styleUrl>#style-yarmarki</styleUrl>
 <description><![CDATA[Ярмарка на Староместской площади у Ратуши. Логичный кандидат по дороге к/мимо Вроцлава.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
 <Point><coordinates>14.4209714,50.0874453,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>Будапешт — Vörösmarty tér</name>
-<styleUrl>#style-yarmarki</styleUrl>
-<description><![CDATA[Ярмарка на площади Vörösmarty. Дальше от якоря, но в топе статьи / кандидатах.<br/>Идея из Интересности.md (TripMyDream); не подтверждённый план.]]></description>
-<Point><coordinates>19.0504065,47.4963706,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>Вроцлав — Jarmark Bożonarodzeniowy (Rynek)</name>
