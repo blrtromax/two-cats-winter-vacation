@@ -9,36 +9,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@380;500;640&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
   <header class="hero">
     <p class="eyebrow">3–17 декабря 2026</p>
     <div class="cats" aria-hidden="true">
-      <svg viewBox="0 0 64 48"><path d="M8 28 L14 10 L22 22 L32 8 L42 22 L50 10 L56 28 C56 40 46 46 32 46 C18 46 8 40 8 28Z"/></svg>
-      <svg viewBox="0 0 64 48"><path d="M10 30 L16 12 L24 24 L32 14 L40 24 L48 12 L54 30 C54 42 44 46 32 46 C20 46 10 42 10 30Z"/></svg>
+      <svg viewBox="0 0 64 48"><path d="M27 46V34c0-4 3-7 6-8l-2-9 6 7 2-10 4 10c6-1 13 3 14 10v12H27z"/><path d="M25 32c-8 1-12 8-8 13 3-5 8-6 12-4-2-3-3-6-4-9z"/></svg>
+      <svg viewBox="0 0 64 48"><g transform="translate(64 0) scale(-1 1)"><path d="M27 46V34c0-4 3-7 6-8l-2-9 6 7 2-10 4 10c6-1 13 3 14 10v12H27z"/><path d="M25 32c-8 1-12 8-8 13 3-5 8-6 12-4-2-3-3-6-4-9z"/></g></svg>
     </div>
     <h1>Two Cats<br>Winter Vacation</h1>
     <p class="lede">Своё авто, полумарафон в холмах Просекко и обратный путь через ярмарки. Ночи, которые уже выбраны, отмечены ценой. Больцано и даты во Вроцлаве ещё открыты.</p>
     <ol class="route">
-      <li>Брест</li>
-      <li>Брно</li>
-      <li>Тревизо</li>
-      <li>Видор</li>
-      <li>Больцано</li>
-      <li>Зальцбург</li>
-      <li>Прага</li>
-      <li>Живец</li>
-      <li>Рабка</li>
-      <li>Вроцлав</li>
+      <li><a href="#d-brest">Брест</a></li>
+      <li><a href="#d-brno">Брно</a></li>
+      <li><a href="#d-treviso">Тревизо</a></li>
+      <li><a href="#d-vidor">Видор</a></li>
+      <li><a href="#d-bolzano">Больцано</a></li>
+      <li><a href="#d-salzburg">Зальцбург</a></li>
+      <li><a href="#d-prague">Прага</a></li>
+      <li><a href="#d-zywiec">Живец</a></li>
+      <li><a href="#d-rabka">Рабка</a></li>
+      <li><a href="#d-wroclaw">Вроцлав</a></li>
     </ol>
   </header>
 
   <nav>
-    <a href="#days">Дни</a>
-    <a href="#starts">Старты</a>
-    <a href="#nights">Ночи</a>
-    <a href="#walks">Прогулки</a>
-    <a href="#open">Открыто</a>
+    <div class="bar">
+      <a href="#days">Дни</a>
+      <a href="#map">Карта</a>
+      <a href="#starts">Старты</a>
+      <a href="#nights">Ночи</a>
+      <a href="#walks">Прогулки</a>
+      <a href="#open">Открыто</a>
+    </div>
   </nav>
 
   <main>
@@ -46,21 +50,21 @@
       <h2>Как едем</h2>
       <p class="section-note">Voyah Free 318. 28 ноября — Минск, Барановичи, Брест. 3 декабря рано утром выезд из Бреста.</p>
       <ol class="days">
-        <li>
+        <li id="d-brest">
           <time datetime="2026-12-03">3 дек</time>
           <div>
             <h3>Брест → Брно</h3>
             <p>Первая ночь в Чехии. TWILL Apartments, €46,86.</p>
           </div>
         </li>
-        <li>
+        <li id="d-brno">
           <time datetime="2026-12-04">4 дек</time>
           <div>
-            <h3>Брно → Тревизо</h3>
+            <h3 id="d-treviso">Брно → Тревизо</h3>
             <p>Agriturismo Al Botteniga, €81,92. Утром следующего дня отсюда удобно на parkrun.</p>
           </div>
         </li>
-        <li>
+        <li id="d-vidor">
           <time datetime="2026-12-05">5 дек</time>
           <div>
             <h3>Parkrun, потом номера</h3>
@@ -74,35 +78,35 @@
             <p>Старт 09:45, La Tordera Winery, via Alné Bosco 23, Vidor. Полумарафон, лимит 4 часа. Вторая ночь в Casa Francesca.</p>
           </div>
         </li>
-        <li>
+        <li id="d-bolzano">
           <time datetime="2026-12-07">7–9 дек</time>
           <div>
             <h3>База у Больцано</h3>
             <p>Около двух часов от Видора. Отсюда Seiser Alm и зимние прогулки. Жильё в зоне 39100 ещё выбираем.</p>
           </div>
         </li>
-        <li>
+        <li id="d-salzburg">
           <time datetime="2026-12-09">9 дек</time>
           <div>
             <h3>Зальцбург</h3>
             <p>Утром выезд, около четырёх часов. Vogelweiderhof Rooms, Vogelweiderstraße 93a. €109,52, завтрак, парковка бесплатно.</p>
           </div>
         </li>
-        <li>
+        <li id="d-prague">
           <time datetime="2026-12-10">10 дек</time>
           <div>
             <h3>Прага</h3>
             <p>Около четырёх часов от Зальцбурга. Jana Masaryka 49. €72 с завтраком, парковка +€12.</p>
           </div>
         </li>
-        <li>
+        <li id="d-zywiec">
           <time datetime="2026-12-11">11–13 дек</time>
           <div>
             <h3>Живец, вчетвером</h3>
             <p>Osiedle 700-lecia 30/1. 567 PLN, оплачено 432,62 BYN. Вместе с Витой и Максом. 12-го утром parkrun, 13-го утром выезд в Рабку.</p>
           </div>
         </li>
-        <li>
+        <li id="d-wroclaw">
           <time datetime="2026-12-13">после 13</time>
           <div>
             <h3>Вроцлав</h3>
@@ -110,6 +114,13 @@
           </div>
         </li>
       </ol>
+    </section>
+
+    <section id="map">
+      <h2>Карта</h2>
+      <p class="section-note">Ночёвки, старты, ярмарки, аутлеты и выходы на тропы. Подложка <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
+      <div id="trip-map" role="region" aria-label="Карта точек поездки"></div>
+      <ul class="legend" id="map-legend"></ul>
     </section>
 
     <section id="starts">
@@ -139,7 +150,7 @@
           <p>Park Zamkowy, ul. Zamkowa 2.</p>
           <a href="https://www.parkrun.pl/parkzamkowywzywcu/">parkrun.pl</a>
         </article>
-        <article>
+        <article id="d-rabka">
           <p class="when">воскресенье 13 декабря · 11:00</p>
           <h3>Perły Małopolski</h3>
           <p>Rabka-Zdrój, амфитеатр, ul. Chopina 17. Дистанции 20,1 / 14,1 / 7,5 км. Запись ещё не закрыта.</p>
@@ -221,7 +232,7 @@
           </ul>
         </article>
       </div>
-      <p class="section-note">Outlets после 7 декабря — если впишется переезд: Noventa di Piave, Palmanova, Salewa в Соне, Franciacorta. День не выбран. Точки лежат в <a href="map.kml">KML</a>.</p>
+      <p class="section-note">Outlets после 7 декабря — если впишется переезд: Noventa di Piave, Palmanova, Salewa в Соне, Franciacorta. День не выбран. Точки на <a href="#map">карте</a>.</p>
     </section>
 
     <section id="open">
@@ -241,5 +252,7 @@
   <footer>
     <p>Two Cats Winter Vacation · декабрь 2026</p>
   </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="map.js"></script>
 </body>
 </html>
