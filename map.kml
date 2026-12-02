@@ -113,9 +113,9 @@
 <Point><coordinates>19.2120367,49.6812121,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>Вроцлав — у Виты и Макса (даты TBD, после 13 дек)</name>
+<name>Вроцлав — у Виты и Макса (до 15 дек)</name>
 <styleUrl>#style-zhilye</styleUrl>
-<description><![CDATA[€0 · Byczyńska 19, 51-503 Wrocław, Poland · у Виты и Макса<br/>Даты остановки TBD · после Rabka 13 дек]]></description>
+<description><![CDATA[€0 · Byczyńska 19, 51-503 Wrocław, Poland · у Виты и Макса<br/>после Rabka 13 дек → до 15 дек · 15 дек выезд → Брест]]></description>
 <Point><coordinates>17.1278119,51.1195356,0</coordinates></Point>
 </Placemark>
 </Folder>
@@ -148,7 +148,7 @@
 <Placemark>
 <name>Perły Małopolski Rabka-Zdrój — Amfiteatr (13 дек)</name>
 <styleUrl>#style-zabegi</styleUrl>
-<description><![CDATA[ЗАПЛАНИРОВАНО · вс 13 дек 2026, старт 11:00<br/>Amfiteatr w Rabce-Zdrój, ul. Chopina 17<br/>Дистанции 20,1 / 14,1 / 7,5 км<br/><a href="https://perlymalopolski.pl/rabka-zdroj/">https://perlymalopolski.pl/rabka-zdroj/</a>]]></description>
+<description><![CDATA[ЗАПИСАН, ОПЛАЧЕН · вс 13 дек 2026, старт 11:00<br/>Amfiteatr w Rabce-Zdrój, ul. Chopina 17<br/>Дистанции 20,1 / 14,1 / 7,5 км<br/><a href="https://perlymalopolski.pl/rabka-zdroj/">https://perlymalopolski.pl/rabka-zdroj/</a>]]></description>
 <Point><coordinates>19.9649799,49.6093543,0</coordinates></Point>
 </Placemark>
 </Folder>
@@ -196,7 +196,7 @@
 <Placemark>
 <name>Вроцлав (Wrocław) — обратный путь</name>
 <styleUrl>#style-interesnosti</styleUrl>
-<description><![CDATA[после 13 дек · даты ночёвок TBD]]></description>
+<description><![CDATA[после Rabka 13 дек → до 15 дек у Виты и Макса · 15 дек Вроцлав → Брест]]></description>
 <Point><coordinates>17.0326689,51.1089776,0</coordinates></Point>
 </Placemark>
 </Folder>
