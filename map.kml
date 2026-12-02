@@ -178,6 +178,12 @@
 <description><![CDATA[Piazza Cascina Moie 1/2, 25050 Rodengo Saiano (BS)<br/><a href="https://www.franciacortadesignervillage.com/en/">https://www.franciacortadesignervillage.com/en/</a>]]></description>
 <Point><coordinates>10.1194787,45.5777612,0</coordinates></Point>
 </Placemark>
+<Placemark>
+<name>Wrocław Fashion Outlet</name>
+<styleUrl>#style-autlety</styleUrl>
+<description><![CDATA[Graniczna 2, 54-610 Wrocław<br/><a href="https://www.wroclawfashionoutlet.com/en">https://www.wroclawfashionoutlet.com/en</a>]]></description>
+<Point><coordinates>16.9461538,51.1073172,0</coordinates></Point>
+</Placemark>
 </Folder>
 
 <Folder><name>Интересности</name>
