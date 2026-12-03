@@ -160,6 +160,22 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
+.days li.is-done {
+  opacity: 0.68;
+}
+
+.days li.is-done time {
+  color: var(--pine);
+}
+
+.days li.is-done time::after {
+  content: " · готово";
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
 .days time {
   font-family: Fraunces, Georgia, serif;
   color: var(--rust);
