@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@380;500;640&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261202c">
+  <link rel="stylesheet" href="styles.css?v=20261203a">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -37,6 +37,7 @@
 
   <nav>
     <div class="bar">
+      <a href="#progress">Где мы</a>
       <a href="#days">Дни</a>
       <a href="#map">Карта</a>
       <a href="#starts">Старты</a>
@@ -47,6 +48,16 @@
   </nav>
 
   <main>
+    <section id="progress">
+      <h2>Где мы сейчас</h2>
+      <p class="section-note">Пройденный путь по чекпоинтам. Дорога проложена заранее; на странице только готовая геометрия.</p>
+      <div class="progress-stats" aria-live="polite">
+        <p><span class="progress-label">Пройдено</span> <strong id="progress-km">…</strong></p>
+        <p><span class="progress-label">Обновлено</span> <strong id="progress-updated">…</strong></p>
+      </div>
+      <div id="progress-map" role="region" aria-label="Карта пройденного пути"></div>
+    </section>
+
     <section id="days">
       <h2>Как едем</h2>
       <p class="section-note">Voyah Free 318. 28 ноября — Минск, Барановичи, Брест. 3 декабря рано утром выезд из Бреста.</p>
@@ -257,6 +268,7 @@
     <p>Two Cats Winter Vacation · декабрь 2026</p>
   </footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="progress.js?v=20261203a"></script>
   <script src="map.js?v=20261202c"></script>
 </body>
 </html>
