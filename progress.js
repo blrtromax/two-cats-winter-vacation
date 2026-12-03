@@ -1,5 +1,5 @@
 (function () {
-  const PROGRESS_VERSION = "20261203b";
+  const PROGRESS_VERSION = "20261203c";
   const HERE_COLOR = "#8d3a2c";
   const PATH_COLOR = "#1e4638";
   const PAST_COLOR = "#a68448";
@@ -37,6 +37,19 @@
     }).format(date);
   }
 
+  function formatTableTime(iso) {
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return iso;
+    return new Intl.DateTimeFormat("ru-RU", {
+      timeZone: "Europe/Warsaw",
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    }).format(date);
+  }
+
   function formatKm(km) {
     const n = Number(km) || 0;
     return new Intl.NumberFormat("ru-RU", {
@@ -56,6 +69,65 @@
     }
   }
 
+  function setSectionNote(data) {
+    const noteEl = document.getElementById("progress-section-note");
+    if (!noteEl) return;
+    const note = typeof data.sectionNote === "string" ? data.sectionNote.trim() : "";
+    if (note) noteEl.textContent = note;
+  }
+
+  function segmentDistanceKm(segments, index) {
+    if (index < 1) return null;
+    const match = segments.find(
+      (segment) => segment.from === index - 1 && segment.to === index,
+    );
+    if (!match || !Number.isFinite(Number(match.distanceKm))) return null;
+    return Number(match.distanceKm);
+  }
+
+  function renderCheckpointTable(checkpoints, segments, totalKm) {
+    const body = document.getElementById("progress-checkpoints-body");
+    if (!body) return;
+
+    if (!checkpoints.length) {
+      body.innerHTML = `<tr><td colspan="6">Пока нет чекпоинтов</td></tr>`;
+      return;
+    }
+
+    const rows = checkpoints.map((point, index) => {
+      const km = segmentDistanceKm(segments, index);
+      const segmentLabel =
+        index === 0
+          ? "—"
+          : `${checkpoints[index - 1].name || "?"} → ${point.name || "?"}`;
+      const kmLabel = index === 0 ? "—" : km == null ? "—" : formatKm(km);
+
+      return (
+        `<tr>` +
+        `<td data-label="№">${index + 1}</td>` +
+        `<td data-label="Время">${escapeHtml(formatTableTime(point.time))}</td>` +
+        `<td data-label="Точка">${escapeHtml(point.name || "—")}</td>` +
+        `<td data-label="Заметка">${escapeHtml(point.note || "—")}</td>` +
+        `<td data-label="Отрезок">${escapeHtml(segmentLabel)}</td>` +
+        `<td data-label="км">${escapeHtml(kmLabel)}</td>` +
+        `</tr>`
+      );
+    });
+
+    rows.push(
+      `<tr class="progress-total">` +
+        `<td data-label="№"></td>` +
+        `<td data-label="Время"></td>` +
+        `<td data-label="Точка"><strong>Итого</strong></td>` +
+        `<td data-label="Заметка"></td>` +
+        `<td data-label="Отрезок"></td>` +
+        `<td data-label="км"><strong>${escapeHtml(formatKm(totalKm))} км</strong></td>` +
+      `</tr>`,
+    );
+
+    body.innerHTML = rows.join("");
+  }
+
   function toLatLngs(coordinates) {
     return coordinates.map(([lon, lat]) => [lat, lon]);
   }
@@ -70,7 +142,9 @@
       const segments = Array.isArray(data.segments) ? data.segments : [];
       const bounds = [];
 
+      setSectionNote(data);
       setStats(data);
+      renderCheckpointTable(checkpoints, segments, data.kmTravelled);
 
       for (const segment of segments) {
         const coords = segment.coordinates;
@@ -129,7 +203,11 @@
       console.error(err);
       const kmEl = document.getElementById("progress-km");
       const updatedEl = document.getElementById("progress-updated");
+      const body = document.getElementById("progress-checkpoints-body");
       if (kmEl) kmEl.textContent = "—";
       if (updatedEl) updatedEl.textContent = "не удалось загрузить";
+      if (body) {
+        body.innerHTML = `<tr><td colspan="6">Не удалось загрузить чекпоинты</td></tr>`;
+      }
     });
 })();

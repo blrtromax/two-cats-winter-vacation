@@ -270,6 +270,40 @@ footer {
   margin: 0 0 0.95rem;
 }
 
+.progress-table-wrap {
+  margin: 0 0 1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.progress-checkpoints {
+  margin: 0;
+  border-radius: 0;
+  background: transparent;
+  min-width: 640px;
+}
+
+.progress-checkpoints th,
+.progress-checkpoints td {
+  white-space: nowrap;
+}
+
+.progress-checkpoints td:nth-child(3),
+.progress-checkpoints td:nth-child(4),
+.progress-checkpoints td:nth-child(5) {
+  white-space: normal;
+  min-width: 10rem;
+}
+
+.progress-checkpoints tr.progress-total td {
+  border-bottom: none;
+  background: rgba(30, 70, 56, 0.06);
+  font-family: Fraunces, Georgia, serif;
+}
+
 .progress-stats p {
   margin: 0;
   font-size: 1.02rem;
@@ -362,4 +396,63 @@ footer {
   #progress-map { height: 380px; }
   .days li { grid-template-columns: 1fr; gap: 0.15rem; }
   nav .bar { gap: 0.8rem; overflow-x: auto; }
+
+  .progress-table-wrap {
+    overflow: visible;
+  }
+
+  .progress-checkpoints {
+    min-width: 0;
+  }
+
+  .progress-checkpoints thead {
+    display: none;
+  }
+
+  .progress-checkpoints,
+  .progress-checkpoints tbody,
+  .progress-checkpoints tr,
+  .progress-checkpoints td {
+    display: block;
+    width: 100%;
+  }
+
+  .progress-checkpoints tr {
+    padding: 0.85rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .progress-checkpoints tr:last-child {
+    border-bottom: none;
+  }
+
+  .progress-checkpoints td {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.35rem 0.75rem;
+    padding: 0.2rem 0;
+    border-bottom: none;
+    white-space: normal;
+    min-width: 0;
+  }
+
+  .progress-checkpoints td::before {
+    content: attr(data-label);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .progress-checkpoints td:empty,
+  .progress-checkpoints td:not([data-label]),
+  .progress-checkpoints tr.progress-total td:not([data-label="Точка"]):not([data-label="км"]) {
+    display: none;
+  }
+
+  .progress-checkpoints tr.progress-total td[data-label="Точка"],
+  .progress-checkpoints tr.progress-total td[data-label="км"] {
+    display: grid;
+  }
 }
