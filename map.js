@@ -71,7 +71,7 @@ const droppedTitleRe = new RegExp(
 );
 
 // Bump when map.kml changes so browsers skip a stale CDN/browser cache.
-const MAP_KML_VERSION = "20261202c";
+const MAP_KML_VERSION = "20261206a";
 
 fetch(`map.kml?v=${MAP_KML_VERSION}`, { cache: "no-cache" })
   .then((response) => response.text())
