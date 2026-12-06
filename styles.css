@@ -90,7 +90,7 @@ h1 {
 
 .route a:hover { color: var(--pine); }
 
-.days li,
+.days > li,
 .cards article {
   scroll-margin-top: 3.6rem;
 }
@@ -152,7 +152,7 @@ h2 {
   gap: 0;
 }
 
-.days li {
+.days > li {
   display: grid;
   grid-template-columns: 6.2rem 1fr;
   gap: 1rem;
@@ -160,15 +160,15 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
-.days li.is-done {
+.days > li.is-done {
   opacity: 0.68;
 }
 
-.days li.is-done time {
+.days > li.is-done time {
   color: var(--pine);
 }
 
-.days li.is-done time::after {
+.days > li.is-done time::after {
   content: " · готово";
   font-family: Outfit, "Segoe UI", sans-serif;
   font-size: 0.78rem;
@@ -271,12 +271,39 @@ footer {
 }
 
 #trip-map,
-#progress-map {
+#progress-map,
+#day-ranui-map {
   height: 520px;
   border: 1px solid var(--line);
   border-radius: 16px;
   position: relative;
   z-index: 0;
+}
+
+#day-ranui-map {
+  height: 320px;
+  margin-top: 0.85rem;
+}
+
+.day-plan {
+  margin: 0.55rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+}
+
+.day-plan li + li {
+  margin-top: 0.4rem;
+}
+
+.day-plan strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.map-caption {
+  margin: 0.45rem 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
 }
 
 .progress-stats {
@@ -410,7 +437,8 @@ footer {
 @media (max-width: 640px) {
   #trip-map,
   #progress-map { height: 380px; }
-  .days li { grid-template-columns: 1fr; gap: 0.15rem; }
+  #day-ranui-map { height: 260px; }
+  .days > li { grid-template-columns: 1fr; gap: 0.15rem; }
   nav .bar { gap: 0.8rem; overflow-x: auto; }
 
   .progress-table-wrap {

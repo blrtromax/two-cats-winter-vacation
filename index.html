@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@380;500;640&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261204a">
+  <link rel="stylesheet" href="styles.css?v=20261207a">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -110,8 +110,15 @@
         <li id="d-bolzano">
           <time datetime="2026-12-07">7–9 дек</time>
           <div>
-            <h3>База у Больцано</h3>
-            <p>Около двух часов от Видора. Brugger Hof, Untrum 10, Feldthurns / Velturno. €237,60, кухня есть, завтрак не включён. Отсюда Seiser Alm и зимние прогулки.</p>
+            <h3>Ranui, потом Brugger Hof</h3>
+            <p>Пн 7 дек — день Val di Funes, затем база в Feldthurns.</p>
+            <ol class="day-plan">
+              <li><strong>Выезд</strong> из B&amp;B Casa Francesca, Alano di Piave → Ranui / St. Maddalena (Val di Funes). OSRM driving: ~195 км, ~2 ч 40 мин. Разумный выезд ~07:00–07:15 (рассвет ~07:43, закат ~16:25).</li>
+              <li><strong>Поход</strong> Ranui (или короче с парковки Malga Zannes, €10) → Rifugio Odle / Geisleralm → Cinema delle Odle. С Zannes ~4–5 км в один конец, набор ~+270–320 м; с Ranui длиннее (~7–8 км one-way, набор ~+550–650 м). В теме AWD — погулять 2–4 часа, если дорога укатана и без льда; при льде — кошки. <a href="https://forum.awd.ru/viewtopic.php?t=440395">Источник маршрута · AWD t=440395</a>.</li>
+              <li><strong>Заселение</strong> Ranui → Brugger Hof, Untrum 10, Feldthurns / Velturno. OSRM: ~14 км, ~16 мин. Ночи 7→9: €237,60, кухня есть, завтрак не включён.</li>
+            </ol>
+            <div id="day-ranui-map" role="region" aria-label="Карта похода Ranui → Odle"></div>
+            <p class="map-caption">Трек-точки: Ranui → развилка у Zannes → Rifugio Odle / Geislerkino. Парковка — Ranui / конец Santa Maddalena или Malga Zannes.</p>
           </div>
         </li>
         <li id="d-salzburg">
@@ -255,7 +262,7 @@
           <ul>
             <li>Seiser Alm / Альпе-ди-Сьюзи — плато, канатка из Зайса или Ортизеи.</li>
             <li>Плётцвизе: шатл от Brückele, приют Дюрренштайн, виды на Tre Cime. На льду — кошки.</li>
-            <li>Val di Funes: Ranui или Malga Zannes → Rifugio Odle, 2–4 часа.</li>
+            <li>Пн 7 дек · Val di Funes: Ranui / St. Maddalena или Malga Zannes → Rifugio Odle / Cinema delle Odle, 2–4 часа. <a href="#d-bolzano">План дня</a> · <a href="https://forum.awd.ru/viewtopic.php?t=440395">AWD</a>.</li>
             <li>Земляные пирамиды Ренона: канатка и узкоколейка, около 5,5 км.</li>
           </ul>
         </article>
@@ -285,6 +292,6 @@
   </footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="progress.js?v=20261205b"></script>
-  <script src="map.js?v=20261206a"></script>
+  <script src="map.js?v=20261207a"></script>
 </body>
 </html>

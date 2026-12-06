@@ -71,7 +71,7 @@ const droppedTitleRe = new RegExp(
 );
 
 // Bump when map.kml changes so browsers skip a stale CDN/browser cache.
-const MAP_KML_VERSION = "20261206a";
+const MAP_KML_VERSION = "20261207a";
 
 fetch(`map.kml?v=${MAP_KML_VERSION}`, { cache: "no-cache" })
   .then((response) => response.text())
@@ -111,3 +111,58 @@ fetch(`map.kml?v=${MAP_KML_VERSION}`, { cache: "no-cache" })
     if (bounds.length) map.fitBounds(bounds, { padding: [28, 28] });
     renderLegend();
   });
+
+// Day-7 hike: Ranui → Rifugio Odle / Geislerkino (track points for #day-ranui-map).
+const ranuiHike = {
+  track: [
+    [46.63575, 11.72577], [46.63661, 11.72368], [46.6374, 11.72061],
+    [46.64068, 11.72121], [46.64209, 11.72424], [46.64444, 11.72685],
+    [46.64336, 11.72742], [46.64217, 11.72688], [46.6402, 11.72767],
+    [46.63789, 11.72898], [46.63591, 11.73148], [46.63498, 11.73401],
+    [46.63483, 11.73828], [46.6355, 11.74151], [46.63676, 11.74495],
+    [46.63761, 11.74798], [46.6369, 11.75063], [46.63634, 11.75396],
+    [46.63621, 11.75782], [46.63647, 11.76002], [46.632, 11.7625],
+    [46.6285, 11.758], [46.625, 11.754], [46.6225, 11.751],
+    [46.62099, 11.7495], [46.62129, 11.74889],
+  ],
+  points: [
+    { name: "Ranui · парковка / старт", latlng: [46.63575, 11.72582], color: "#2f6b4f" },
+    { name: "Malga Zannes · короткий старт", latlng: [46.6356, 11.76707], color: "#a68448" },
+    { name: "Rifugio Odle / Geisleralm", latlng: [46.62099, 11.7495], color: "#8d3a2c" },
+    { name: "Cinema delle Odle", latlng: [46.62129, 11.74889], color: "#3d6b8a" },
+  ],
+};
+
+const dayRanuiEl = document.getElementById("day-ranui-map");
+if (dayRanuiEl) {
+  const dayMap = L.map(dayRanuiEl, { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  }).addTo(dayMap);
+  dayMap.on("click", () => dayMap.scrollWheelZoom.enable());
+
+  L.polyline(ranuiHike.track, {
+    color: "#2f6b4f",
+    weight: 4,
+    opacity: 0.9,
+    lineJoin: "round",
+    lineCap: "round",
+  }).addTo(dayMap);
+
+  const dayBounds = [];
+  for (const point of ranuiHike.points) {
+    dayBounds.push(point.latlng);
+    L.circleMarker(point.latlng, {
+      radius: 8,
+      color: "#fffdf8",
+      weight: 2,
+      fillColor: point.color,
+      fillOpacity: 1,
+    })
+      .bindPopup(`<strong>${escapeHtml(point.name)}</strong>`)
+      .addTo(dayMap);
+  }
+  for (const latlng of ranuiHike.track) dayBounds.push(latlng);
+  dayMap.fitBounds(dayBounds, { padding: [24, 24] });
+}

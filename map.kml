@@ -256,14 +256,26 @@
 <Placemark>
 <name>Malga Zannes / Parkplatz Zannes — старт Val di Funes</name>
 <styleUrl>#style-start-marshrutov</styleUrl>
-<description><![CDATA[Парковка ближе к цели: старт к Rifugio Odle / Geisleralm и Cinema delle Odle. AWD t=440395.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<description><![CDATA[Пн 7 дек · парковка ближе к цели (€10): короткий старт к Rifugio Odle / Geisleralm и Cinema delle Odle (~4–5 км one-way). AWD t=440395.]]></description>
 <Point><coordinates>11.7670682,46.6356008,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>Ranui — альтернативный старт Val di Funes</name>
+<name>Ranui — старт Val di Funes (7 дек)</name>
 <styleUrl>#style-start-marshrutov</styleUrl>
-<description><![CDATA[Парковка в конце Santa Maddalena / район Ranui — альтернативный старт того же зимнего маршрута к Odle. AWD t=440395.<br/>Окно базы 7–9 дек у Больцано · конкретный день хайка не зафиксирован]]></description>
+<description><![CDATA[Пн 7 дек · парковка в конце Santa Maddalena / район Ranui — основной старт зимнего маршрута к Odle (длиннее, чем с Zannes). Затем заселение Brugger Hof. AWD t=440395.]]></description>
 <Point><coordinates>11.7258170,46.6357468,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Rifugio Odle / Geisleralm</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Пн 7 дек · цель хайка из Ranui / Zannes. Зимой обычно работает как ресторан — проверить график. AWD t=440395.]]></description>
+<Point><coordinates>11.7494969,46.6209871,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Cinema delle Odle / Geislerkino</name>
+<styleUrl>#style-start-marshrutov</styleUrl>
+<description><![CDATA[Пн 7 дек · смотровая у Geisleralm, виды на Odle. AWD t=440395.]]></description>
+<Point><coordinates>11.7488904,46.6212946,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>Parkplatz Fischleinbodenhütte — старт Val Fiscalina</name>
