@@ -1,5 +1,5 @@
 (function () {
-  const PROGRESS_VERSION = "20261207f";
+  const PROGRESS_VERSION = "20261208a";
   const HERE_COLOR = "#8d3a2c";
   const PATH_COLOR = "#1e4638";
   const PAST_COLOR = "#a68448";
