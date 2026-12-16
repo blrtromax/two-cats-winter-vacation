@@ -1,0 +1,1076 @@
+{
+  "tag": "#Италия и ярмарки 2026",
+  "operations": [
+    {
+      "date": "2026-11-09",
+      "category": "Спорт / Соревнования",
+      "amount": 47.64,
+      "currency": "EUR",
+      "payee": "ESP CONEGLIANO VALDOBBIADE",
+      "comment": "Слот на забег мне",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-11-15",
+      "category": "Жильё",
+      "amount": 46.86,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "3-4 декабря в Брно",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "Жильё",
+      "amount": 75.92,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Жилье в Тревизо",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-11-26",
+      "category": "Жильё",
+      "amount": 215.71,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Жилье в Живец 11-13 декабря",
+      "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "Спорт / Соревнования",
+      "amount": 155,
+      "currency": "PLN",
+      "payee": "",
+      "comment": "Забег в Польше",
+      "account": "Для учёта в расходах, zł"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "Спорт / Соревнования",
+      "amount": 155,
+      "currency": "PLN",
+      "payee": "",
+      "comment": "Забег в Польше Кате",
+      "account": "Для учёта в расходах, zł"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "Жильё",
+      "amount": 72,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Прага 10-11 декабря",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Жильё",
+      "amount": 102.42,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Зальцбург 9-10 декабря",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "Проезд",
+      "amount": 150,
+      "currency": "PLN",
+      "payee": "",
+      "comment": "Страховка на авто на месяц",
+      "account": "Для учёта в расходах, zł"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "Проезд",
+      "amount": 41.89,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Виньетка в Чехии на 10 дней",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "Проезд",
+      "amount": 12.8,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Виньетка в Австрии",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "Жильё",
+      "amount": 174,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Жилье возле Видор",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "Проезд",
+      "amount": 4,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Распечатка страховки на машину",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Voyah free 318 / Зарядка",
+      "amount": 0.02,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "В зоне ожидания",
+      "account": "Альфа-Банк"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Проезд",
+      "amount": 22.5,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Зона ожидания",
+      "account": "Альфа-Банк"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Проезд",
+      "amount": 20.95,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "За парковку в Брно",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Проезд",
+      "amount": 45,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Налог за выезд за границу",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Мобильная связь",
+      "amount": 37.65,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Интернет",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Продукты",
+      "amount": 13.03,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Кофе и вода в дорогу",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 41.04,
+      "currency": "BYN",
+      "payee": "POL MCDONALDS 049 W-WA",
+      "comment": "Завтрак в макдональдс возле Варшавы",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Проезд",
+      "amount": 211.65,
+      "currency": "BYN",
+      "payee": "POL HYPEROIL SP",
+      "comment": "48.66 возле Гливице",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 46.87,
+      "currency": "BYN",
+      "payee": "POL RESTAURACJA U ROKOS",
+      "comment": "Обед возле Гдивице в Aushan",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 150,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Глинтвейн",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Мелкие покупки",
+      "amount": 100,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Стаканы для глинтвейна",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 160,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Глинтвейн",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Мелкие покупки",
+      "amount": 120,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Дракон/крокодил на елку",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 140,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Сосика с хлебом и горчицей",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 246,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Огромный драник с сыром",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Кафе и рестораны",
+      "amount": 20.87,
+      "currency": "BYN",
+      "payee": "CZE VINDOM",
+      "comment": "Гдинтвейн",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "Продукты",
+      "amount": 45.19,
+      "currency": "BYN",
+      "payee": "CZE Lidl dekuje za nakup",
+      "comment": "",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Проезд",
+      "amount": 125.79,
+      "currency": "BYN",
+      "payee": "CZE Ono - Brno - Popovice",
+      "comment": "25.17 литра на выезде из Брно",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Кафе и рестораны",
+      "amount": 60,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Кофе на заправке",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Забота о себе",
+      "amount": 0.7,
+      "currency": "EUR",
+      "payee": "AUT Autogrill WC",
+      "comment": "Туалет по дороге в Австрии",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Продукты",
+      "amount": 4.99,
+      "currency": "EUR",
+      "payee": "AUT Avolta Autogrill Austr",
+      "comment": "Ведро чипсов",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Кафе и рестораны",
+      "amount": 6.9,
+      "currency": "EUR",
+      "payee": "AUT Avolta Autogrill Austr",
+      "comment": "Кофе с собой на заправке",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Проезд",
+      "amount": 71.4,
+      "currency": "EUR",
+      "payee": "AUT TANKSTELLE MAURER",
+      "comment": "44.10 на выезде из Австрии",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Кафе и рестораны",
+      "amount": 35,
+      "currency": "EUR",
+      "payee": "ITA TRATTORIA MIRAMONTI",
+      "comment": "Обед в Италии",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Кафе и рестораны",
+      "amount": 6.69,
+      "currency": "EUR",
+      "payee": "ITA ADS LEDRA OVEST",
+      "comment": "Кофе и конфеты по дороге",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Проезд",
+      "amount": 16.1,
+      "currency": "EUR",
+      "payee": "ITA SAAA4Meolo-Roncade",
+      "comment": "За дорогу до Тревизо в Италии",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Кафе и рестораны",
+      "amount": 42,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Ужин в Тревизо",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Кафе и рестораны",
+      "amount": 3.5,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Стакан просекко на экспо Кате",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Кафе и рестораны",
+      "amount": 23,
+      "currency": "EUR",
+      "payee": "ITA PIZZERIA 900 DI ANASTA",
+      "comment": "Обед в Видор",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Кафе и рестораны",
+      "amount": 4,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Глинтвейн в Feltre",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Продукты",
+      "amount": 0.8,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Кафе и рестораны",
+      "amount": 31,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Ужин",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "Продукты",
+      "amount": 4.39,
+      "currency": "EUR",
+      "payee": "ITA ALIPER",
+      "comment": "",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "Кафе и рестораны",
+      "amount": 7,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Вино после забега",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "Продукты",
+      "amount": 8,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Клементины",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "Кафе и рестораны",
+      "amount": 5.6,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Кофе и конфеты",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "Кафе и рестораны",
+      "amount": 13.5,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Пицца на ужин домой",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Проезд",
+      "amount": 55.91,
+      "currency": "EUR",
+      "payee": "ITA Trento Nord",
+      "comment": "Заправка возле Тренто , 30.24 литра",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Проезд",
+      "amount": 6.5,
+      "currency": "EUR",
+      "payee": "ITA CHIUSA",
+      "comment": "Дорога до гор от Тренто",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Кафе и рестораны",
+      "amount": 42.9,
+      "currency": "EUR",
+      "payee": "ITA DUSLER ALM - UNTERHOLZ",
+      "comment": "Обед на горе",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Проезд",
+      "amount": 10,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Парковка у горы",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Кафе и рестораны",
+      "amount": 6,
+      "currency": "EUR",
+      "payee": "ITA STARBUCKS BOLZANO 255",
+      "comment": "Кофе",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Кафе и рестораны",
+      "amount": 10,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Лепешка на ярмарке",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Продукты",
+      "amount": 39.67,
+      "currency": "EUR",
+      "payee": "ITA ESSELUNGA SPA",
+      "comment": "",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Проезд",
+      "amount": 6,
+      "currency": "EUR",
+      "payee": "ITA PARCHEGGIO BZC AUT",
+      "comment": "Парковка в Bolzano",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "Кафе и рестораны",
+      "amount": 14.6,
+      "currency": "EUR",
+      "payee": "ITA BERGGASTHAUS PLAETZWIE",
+      "comment": "Кофе и штрудель на горе",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "Проезд",
+      "amount": 28.82,
+      "currency": "EUR",
+      "payee": "ITA ENI 03138",
+      "comment": "15.33 литра в горах Италии",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "Хоз нужды",
+      "amount": 3.99,
+      "currency": "EUR",
+      "payee": "ITA GOL S",
+      "comment": "Шампунь",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "Продукты",
+      "amount": 32.59,
+      "currency": "EUR",
+      "payee": "ITA GOL S",
+      "comment": "",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Жильё",
+      "amount": 237.6,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "7-9 декабря возле гор в Италии",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 20.8,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Кофе и вафли в Инсбруке",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 4.8,
+      "currency": "EUR",
+      "payee": "AUT IAI ALTSTADT",
+      "comment": "Глинтвейн в Инсбруке",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Мелкие покупки",
+      "amount": 5,
+      "currency": "EUR",
+      "payee": "AUT IAI ALTSTADT",
+      "comment": "кружка в Инсбруке",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Проезд",
+      "amount": 76.44,
+      "currency": "EUR",
+      "payee": "AUT Disk 6061",
+      "comment": "45.26 литра возле Инсбрук",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 13.4,
+      "currency": "EUR",
+      "payee": "AUT McDonalds 114",
+      "comment": "Кофе и бургеры в макдональдс",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Жильё",
+      "amount": 7.1,
+      "currency": "EUR",
+      "payee": "AUT VogelweiderhofRooms",
+      "comment": "Городской налог в Зальцбурге",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 7.5,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Bosna на ярмарке",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Мелкие покупки",
+      "amount": 5,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Кружка в Зальцбурге",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 10.75,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Гдинтвейн и бутерброд на ярмарке",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Мелкие покупки",
+      "amount": 4,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Кружка в Зальцбурге",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Покупки: одежда, техника",
+      "amount": 16,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Подсвечник декоративный",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 8,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Картоха огромная на ярмарке",
+      "account": "Для учёта в расходах, €"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Продукты",
+      "amount": 4.6,
+      "currency": "EUR",
+      "payee": "AUT CAFE KONDITOREI FURS",
+      "comment": "2 конфеты Моцарт",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "Кафе и рестораны",
+      "amount": 10,
+      "currency": "EUR",
+      "payee": "AUT Christl Alm",
+      "comment": "Глинтвейн",
+      "account": "Priorbank Master"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 19,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Суп и пиво по дороге на обед в Австрии",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 6,
+      "currency": "EUR",
+      "payee": "",
+      "comment": "Кофе по дороге",
+      "account": "BSB MC virtual €"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Жильё",
+      "amount": 14,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Городской налог в Праге",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Проезд",
+      "amount": 41.5,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Парковка в жилье в Праге",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 48.55,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Глинтвейн и трдельник",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 200,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Глинтвейн",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 472,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Шинка на вертеле, ~340 грамм",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 178,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Глинтвейн",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "Кафе и рестораны",
+      "amount": 270,
+      "currency": "CZK",
+      "payee": "",
+      "comment": "Langos",
+      "account": "Для учета в расходах CZK"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Проезд",
+      "amount": 231.26,
+      "currency": "BYN",
+      "payee": "CZE Makro 5040",
+      "comment": "На выезде из Праги 47.08 литра по 35.50",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Кафе и рестораны",
+      "amount": 26.02,
+      "currency": "BYN",
+      "payee": "CZE McDonald's Merin",
+      "comment": "Кофе по дороге",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Кафе и рестораны",
+      "amount": 6.91,
+      "currency": "BYN",
+      "payee": "CZE McDonald's Merin",
+      "comment": "",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Проезд",
+      "amount": 8.28,
+      "currency": "BYN",
+      "payee": "CZE PA7 Videnska (CD)",
+      "comment": "Парковка в Оломоуц",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Кафе и рестораны",
+      "amount": 75.82,
+      "currency": "BYN",
+      "payee": "CZE BREWERY LUSY S.R.O.",
+      "comment": "Обед в Оломоуц",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "Кафе и рестораны",
+      "amount": 121.74,
+      "currency": "BYN",
+      "payee": "POL STREFA           52395",
+      "comment": "Ужин в Живец раменом",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Продукты",
+      "amount": 96.39,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Кафе и рестораны",
+      "amount": 48.13,
+      "currency": "BYN",
+      "payee": "POL CAFE MIETOWKA",
+      "comment": "Завтрак после паркрана",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Кафе и рестораны",
+      "amount": 74.96,
+      "currency": "BYN",
+      "payee": "POL SCHRONISKO II    61052",
+      "comment": "Обед на горе",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Проезд",
+      "amount": 12.14,
+      "currency": "BYN",
+      "payee": "POL Parking Skrzyczne",
+      "comment": "Парковка у горы",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Проезд",
+      "amount": 207.96,
+      "currency": "BYN",
+      "payee": "POL Stacja Paliw Moya nr 74",
+      "comment": "47.60 в Живец",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Кафе и рестораны",
+      "amount": 115.84,
+      "currency": "BYN",
+      "payee": "POL ANATEVKA ANNA SLIWIANY",
+      "comment": "Ужин",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "Продукты",
+      "amount": 37.54,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Проезд",
+      "amount": 9.47,
+      "currency": "BYN",
+      "payee": "POL Parkomat",
+      "comment": "Парковка возле соревнований",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Кафе и рестораны",
+      "amount": 105.23,
+      "currency": "BYN",
+      "payee": "POL STANISLAW HANDZEL",
+      "comment": "Обед после забега",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Проезд",
+      "amount": 13.61,
+      "currency": "BYN",
+      "payee": "POL 5 BALICE MANUAL (2)",
+      "comment": "Дорога до Вроцлава",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Проезд",
+      "amount": 13.61,
+      "currency": "BYN",
+      "payee": "POL 12 BRZECZKOWICE MANUAL (2",
+      "comment": "Дорога до Вроцлава",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Кафе и рестораны",
+      "amount": 21.58,
+      "currency": "BYN",
+      "payee": "POL Goraco Polecam",
+      "comment": "Кофе по дороге",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "Продукты",
+      "amount": 105.27,
+      "currency": "BYN",
+      "payee": "POL JMP S.A. BIEDRONKA 7717",
+      "comment": "",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Кафе и рестораны",
+      "amount": 86.21,
+      "currency": "BYN",
+      "payee": "POL IKEA Wroclaw",
+      "comment": "Обед в IKEA",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Отдых и развлечения",
+      "amount": 52.94,
+      "currency": "BYN",
+      "payee": "POL BOOS EVENTS",
+      "comment": "Карусель на ярмарке во Вроцлаве, на  4х",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Кафе и рестораны",
+      "amount": 9.08,
+      "currency": "BYN",
+      "payee": "POL GOMBOS           09114",
+      "comment": "Сыр на ярмарке с вареньем",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Кафе и рестораны",
+      "amount": 279.62,
+      "currency": "BYN",
+      "payee": "POL DREVNY KOCUR URQUEL",
+      "comment": "Ужин после ярмарки на нас с Катей, Вита с Максом и Виталик Клепча",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Проезд",
+      "amount": 4.84,
+      "currency": "BYN",
+      "payee": "POL Bilety Urbancard Wrocl",
+      "comment": "Проезд на автобусе во Вроцлаве",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Кафе и рестораны",
+      "amount": 56.64,
+      "currency": "BYN",
+      "payee": "POL \"DOM TURYSTY GORA SLEZA",
+      "comment": "Обед на горе",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Проезд",
+      "amount": 216.15,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "49.49 литра из Вроцлава на Сленжу, по 5.65 zl",
+      "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Кафе и рестораны",
+      "amount": 56.43,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Обед на спуске с горы",
+      "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Кафе и рестораны",
+      "amount": 36.33,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Глинтвейн на ярмарке HUTA",
+      "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Продукты",
+      "amount": 37.73,
+      "currency": "BYN",
+      "payee": "POL PODWIEZYCA",
+      "comment": "Набор пива из 3 бутылок",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Проезд",
+      "amount": 6.06,
+      "currency": "BYN",
+      "payee": "POL Parking Przemyslowy HUT",
+      "comment": "Парковка у ярмарки HUTA",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "Кафе и рестораны",
+      "amount": 19.72,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Кофе по дороге из Вроцлава до Варшавы",
+      "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "Проезд",
+      "amount": 37.98,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "8.88 литра по 5.62 по дороге до Тересполя",
+      "account": "Цифровая 1-2-3, BYN"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "Проезд",
+      "amount": 22.87,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "5.03 литра по 5.88 по дороге до Тересполя",
+      "account": "BSB MC virtual"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расходы · Two Cats Winter Vacation</title>
+  <meta name="description" content="Расходы поездки Two Cats Winter Vacation, декабрь 2026 — по категориям и дням, без конвертации валют.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@380;500;640&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261216e">
+</head>
+<body class="exp-page">
+  <header class="hero hero-compact">
+    <p class="eyebrow">3–17 декабря 2026</p>
+    <div class="cats" aria-hidden="true">
+      <svg viewBox="0 0 64 48"><path d="M27 46V34c0-4 3-7 6-8l-2-9 6 7 2-10 4 10c6-1 13 3 14 10v12H27z"/><path d="M25 32c-8 1-12 8-8 13 3-5 8-6 12-4-2-3-3-6-4-9z"/></svg>
+      <svg viewBox="0 0 64 48"><g transform="translate(64 0) scale(-1 1)"><path d="M27 46V34c0-4 3-7 6-8l-2-9 6 7 2-10 4 10c6-1 13 3 14 10v12H27z"/><path d="M25 32c-8 1-12 8-8 13 3-5 8-6 12-4-2-3-3-6-4-9z"/></g></svg>
+    </div>
+    <h1>Расходы</h1>
+    <p class="lede">Факт трат по поездке — в валюте записи, без пересчёта.</p>
+  </header>
+
+  <nav>
+    <div class="bar">
+      <a href="index.html">Маршрут</a>
+      <a href="expenses.html" aria-current="page">Расходы</a>
+      <a href="index.html#progress">Где мы</a>
+      <a href="index.html#map">Карта</a>
+      <a href="index.html#nights">Ночи</a>
+    </div>
+  </nav>
+
+  <main class="exp-main">
+    <section class="exp-intro" aria-labelledby="exp-title">
+      <h2 id="exp-title">Расходы поездки</h2>
+      <p class="exp-meta">
+        <span id="exp-range">…</span>
+        <span class="exp-meta-sep" aria-hidden="true">·</span>
+        <span id="exp-count">…</span>
+      </p>
+      <div class="progress-stats" id="exp-totals" aria-live="polite"></div>
+      <p class="section-note exp-note">Суммы в валюте записи в ZenMoney, без конвертации. Оплаты картами за границей записаны в валюте карты (BYN).</p>
+    </section>
+
+    <section class="exp-table-section" aria-label="Таблица расходов">
+      <div class="exp-table-wrap" role="region" aria-label="Расходы по категориям и дням" tabindex="0">
+        <table class="exp-table" id="exp-table">
+          <thead id="exp-thead"></thead>
+          <tbody id="exp-tbody">
+            <tr><td colspan="2">Загрузка…</td></tr>
+          </tbody>
+          <tfoot id="exp-tfoot"></tfoot>
+        </table>
+      </div>
+      <p class="section-note exp-hint">Нажмите ячейку, категорию или день — откроется список операций.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Two Cats Winter Vacation · декабрь 2026 · <a href="index.html">на главную</a></p>
+  </footer>
+
+  <div id="exp-sheet" class="exp-sheet" hidden>
+    <div class="exp-sheet-backdrop" id="exp-sheet-backdrop" tabindex="-1"></div>
+    <div class="exp-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="exp-sheet-title">
+      <div class="exp-sheet-handle" aria-hidden="true"></div>
+      <header class="exp-sheet-head">
+        <div>
+          <h3 id="exp-sheet-title">Операции</h3>
+          <p id="exp-sheet-sub" class="exp-sheet-sub"></p>
+        </div>
+        <button type="button" class="exp-sheet-close" id="exp-sheet-close" aria-label="Закрыть">×</button>
+      </header>
+      <ul id="exp-sheet-list" class="exp-sheet-list"></ul>
+    </div>
+  </div>
+
+  <script src="expenses.js?v=20261216e"></script>
+</body>
+</html>
