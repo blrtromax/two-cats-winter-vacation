@@ -1,5 +1,5 @@
 (function () {
-  const PROGRESS_VERSION = "20261217c";
+  const PROGRESS_VERSION = "20261217d";
   const HERE_COLOR = "#8d3a2c";
   const PATH_COLOR = "#1e4638";
   const PAST_COLOR = "#a68448";
@@ -55,6 +55,30 @@
     return new Intl.NumberFormat("ru-RU", {
       maximumFractionDigits: n >= 100 ? 0 : 1,
     }).format(n);
+  }
+
+  function formatRuNumber(value, fractionDigits) {
+    const n = Number(value);
+    if (!Number.isFinite(n)) return "—";
+    const digits =
+      typeof fractionDigits === "number"
+        ? fractionDigits
+        : Number.isInteger(n)
+          ? 0
+          : 2;
+    return new Intl.NumberFormat("ru-RU", {
+      minimumFractionDigits: digits,
+      maximumFractionDigits: digits,
+    }).format(n);
+  }
+
+  function formatLitersValue(liters) {
+    if (Array.isArray(liters)) {
+      return liters
+        .map((part) => `${formatRuNumber(part, 2)} л`)
+        .join(" и ");
+    }
+    return `${formatRuNumber(liters, 2)} л`;
   }
 
   function setStats(data) {
@@ -128,6 +152,110 @@
     body.innerHTML = rows.join("");
   }
 
+  function renderTripSummary(summary) {
+    const root = document.getElementById("progress-trip-summary");
+    if (!root) return;
+
+    if (!summary || typeof summary !== "object") {
+      root.hidden = true;
+      root.innerHTML = "";
+      return;
+    }
+
+    const fills = summary.fills && typeof summary.fills === "object" ? summary.fills : {};
+    const fillItems = Array.isArray(fills.items) ? fills.items : [];
+    const charges =
+      summary.charges && typeof summary.charges === "object" ? summary.charges : {};
+    const chargeItems = Array.isArray(charges.items) ? charges.items : [];
+
+    const fillRows = fillItems
+      .map((item) => {
+        const date = escapeHtml(item.date || "—");
+        const place = escapeHtml(item.place || "—");
+        const liters = escapeHtml(formatLitersValue(item.liters));
+        return (
+          `<li>` +
+          `<span class="progress-trip-date">${date}</span>` +
+          `<span class="progress-trip-place">${place}</span>` +
+          `<span class="progress-trip-amount">${liters}</span>` +
+          `</li>`
+        );
+      })
+      .join("");
+
+    const chargeRows = chargeItems
+      .map((item) => {
+        const date = escapeHtml(item.date || "—");
+        const place = escapeHtml(item.place || "—");
+        const cost = escapeHtml(`${formatRuNumber(item.costByn, 2)} BYN`);
+        const soc =
+          Number.isFinite(Number(item.socFrom)) && Number.isFinite(Number(item.socTo))
+            ? ` <span class="progress-trip-soc">(${escapeHtml(String(item.socFrom))}→${escapeHtml(String(item.socTo))}%)</span>`
+            : "";
+        return (
+          `<li>` +
+          `<span class="progress-trip-date">${date}</span>` +
+          `<span class="progress-trip-place">${place}${soc}</span>` +
+          `<span class="progress-trip-amount">${cost}</span>` +
+          `</li>`
+        );
+      })
+      .join("");
+
+    const fuelLabel = escapeHtml(fills.fuel || "Pb95");
+    const fillCount = Number.isFinite(Number(fills.count))
+      ? fills.count
+      : fillItems.reduce(
+          (sum, item) => sum + (Array.isArray(item.liters) ? item.liters.length : 1),
+          0,
+        );
+    const fillTotal = escapeHtml(formatRuNumber(fills.totalLiters, 2));
+    const chargeTotal = escapeHtml(formatRuNumber(charges.totalByn, 2));
+    const chargeEq = escapeHtml(formatRuNumber(charges.equivalentLiters, 2));
+    const chargePrice = escapeHtml(formatRuNumber(charges.pricePerLiterByn, 2));
+    const note = typeof summary.note === "string" ? summary.note.trim() : "";
+
+    root.innerHTML =
+      `<h3 class="progress-trip-title">Топливо и одометр</h3>` +
+      `<p class="progress-trip-line">` +
+      `<span class="progress-trip-label">Пробег по одометру</span>` +
+      `<strong>${escapeHtml(formatRuNumber(summary.odometerKm, 1))} км</strong>` +
+      `<span class="progress-trip-sub">из них ${escapeHtml(formatRuNumber(summary.electricKm, 0))} км на электричестве</span>` +
+      `</p>` +
+      `<details class="progress-trip-fills">` +
+      `<summary>` +
+      `<span class="progress-trip-label">Заправки</span>` +
+      `<strong>${escapeHtml(String(fillCount))} ${fuelLabel}</strong>` +
+      `<span class="progress-trip-sub">${fillTotal} л</span>` +
+      `</summary>` +
+      (fillRows ? `<ul class="progress-trip-list">${fillRows}</ul>` : "") +
+      `</details>` +
+      `<div class="progress-trip-charges">` +
+      `<p class="progress-trip-line">` +
+      `<span class="progress-trip-label">Зарядки</span>` +
+      `</p>` +
+      (chargeRows ? `<ul class="progress-trip-list">${chargeRows}</ul>` : "") +
+      `<p class="progress-trip-charge-total">` +
+      `Всего ${chargeTotal} BYN = ${chargeEq} л эквивалент` +
+      ` <span class="progress-trip-sub">(÷${chargePrice} BYN/л 95)</span>` +
+      `</p>` +
+      `</div>` +
+      `<p class="progress-trip-line progress-trip-totals">` +
+      `<span class="progress-trip-label">Итого топлива</span>` +
+      `<strong>${escapeHtml(formatRuNumber(summary.fuelTotalLiters, 2))} л</strong>` +
+      `</p>` +
+      `<p class="progress-trip-line">` +
+      `<span class="progress-trip-label">Средний расход</span>` +
+      `<strong>${escapeHtml(formatRuNumber(summary.avgConsumptionLPer100Km, 2))} л/100 км</strong>` +
+      `<span class="progress-trip-sub">по одометру</span>` +
+      `</p>` +
+      (note
+        ? `<p class="progress-trip-note">${escapeHtml(note)}</p>`
+        : "");
+
+    root.hidden = false;
+  }
+
   function toLatLngs(coordinates) {
     return coordinates.map(([lon, lat]) => [lat, lon]);
   }
@@ -145,6 +273,7 @@
       setSectionNote(data);
       setStats(data);
       renderCheckpointTable(checkpoints, segments, data.kmTravelled);
+      renderTripSummary(data.tripSummary);
 
       for (const segment of segments) {
         const coords = segment.coordinates;
@@ -204,10 +333,15 @@
       const kmEl = document.getElementById("progress-km");
       const updatedEl = document.getElementById("progress-updated");
       const body = document.getElementById("progress-checkpoints-body");
+      const tripEl = document.getElementById("progress-trip-summary");
       if (kmEl) kmEl.textContent = "—";
       if (updatedEl) updatedEl.textContent = "не удалось загрузить";
       if (body) {
         body.innerHTML = `<tr><td colspan="6">Не удалось загрузить чекпоинты</td></tr>`;
+      }
+      if (tripEl) {
+        tripEl.hidden = true;
+        tripEl.innerHTML = "";
       }
     });
 })();

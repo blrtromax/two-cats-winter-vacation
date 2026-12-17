@@ -347,6 +347,143 @@ footer {
   font-family: Fraunces, Georgia, serif;
 }
 
+.progress-trip-summary {
+  border-top: 1px solid var(--line);
+  background: rgba(30, 70, 56, 0.06);
+  padding: 0.95rem 1rem 1.05rem;
+}
+
+.progress-trip-title {
+  margin: 0 0 0.7rem;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 620;
+  color: var(--pine);
+}
+
+.progress-trip-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.55rem;
+  margin: 0 0 0.55rem;
+  font-size: 0.98rem;
+}
+
+.progress-trip-line strong {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 620;
+  color: var(--pine);
+}
+
+.progress-trip-label {
+  flex: 0 0 100%;
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.progress-trip-sub {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.progress-trip-fills {
+  margin: 0 0 0.75rem;
+}
+
+.progress-trip-fills > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.55rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.progress-trip-fills > summary::-webkit-details-marker {
+  display: none;
+}
+
+.progress-trip-fills > summary::after {
+  content: "▾";
+  margin-left: auto;
+  color: var(--gold);
+  font-size: 0.85rem;
+}
+
+.progress-trip-fills[open] > summary::after {
+  content: "▴";
+}
+
+.progress-trip-fills > summary strong {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 620;
+  color: var(--pine);
+}
+
+.progress-trip-list {
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+}
+
+.progress-trip-list li {
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr) auto;
+  gap: 0.25rem 0.65rem;
+  align-items: baseline;
+  padding: 0.35rem 0;
+  border-top: 1px solid rgba(226, 216, 200, 0.7);
+  font-size: 0.92rem;
+}
+
+.progress-trip-date {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-trip-place {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.progress-trip-amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.progress-trip-soc {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.progress-trip-charges {
+  margin: 0 0 0.75rem;
+}
+
+.progress-trip-charge-total {
+  margin: 0.45rem 0 0;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.progress-trip-totals {
+  margin-top: 0.15rem;
+}
+
+.progress-trip-note {
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  max-width: 36rem;
+}
+
 .progress-stats p {
   margin: 0;
   font-size: 1.02rem;
@@ -498,6 +635,24 @@ footer {
   .progress-checkpoints tr.progress-total td[data-label="Точка"],
   .progress-checkpoints tr.progress-total td[data-label="км"] {
     display: grid;
+  }
+
+  .progress-trip-summary {
+    padding: 0.9rem 0.9rem 1rem;
+  }
+
+  .progress-trip-list li {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    grid-template-areas:
+      "date place"
+      "date amount";
+  }
+
+  .progress-trip-date { grid-area: date; }
+  .progress-trip-place { grid-area: place; }
+  .progress-trip-amount {
+    grid-area: amount;
+    text-align: left;
   }
 }
 

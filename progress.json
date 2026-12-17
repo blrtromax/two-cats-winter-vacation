@@ -1,6 +1,97 @@
 {
   "updatedAt": "2026-12-17T08:34:00+03:00",
   "kmTravelled": 4314.04,
+  "tripSummary": {
+    "odometerKm": 4559.5,
+    "electricKm": 94,
+    "fills": {
+      "count": 12,
+      "fuel": "Pb95",
+      "totalLiters": 417.16,
+      "items": [
+        {
+          "date": "03.12",
+          "place": "Auchan, Гливице",
+          "liters": 48.66
+        },
+        {
+          "date": "04.12",
+          "place": "Tank Ono, Райград",
+          "liters": 25.17
+        },
+        {
+          "date": "04.12",
+          "place": "AS 24, Арнольдштайн",
+          "liters": 44.1
+        },
+        {
+          "date": "07.12",
+          "place": "Delta Energy, Тренто",
+          "liters": 30.24
+        },
+        {
+          "date": "08.12",
+          "place": "Enilive, Брунико",
+          "liters": 15.33
+        },
+        {
+          "date": "09.12",
+          "place": "DISK, Халль-ин-Тироль",
+          "liters": 45.36
+        },
+        {
+          "date": "11.12",
+          "place": "Makro, Прухонице",
+          "liters": 47.08
+        },
+        {
+          "date": "12.12",
+          "place": "MOYA, Живец",
+          "liters": 47.6
+        },
+        {
+          "date": "15.12",
+          "place": "Auchan, Вроцлав",
+          "liters": 49.49
+        },
+        {
+          "date": "16.12",
+          "place": "после Варшавы",
+          "liters": [
+            8.88,
+            5.03
+          ]
+        },
+        {
+          "date": "17.12",
+          "place": "Брест",
+          "liters": 50.22
+        }
+      ]
+    },
+    "charges": {
+      "items": [
+        {
+          "date": "03.12",
+          "place": "зона ожидания",
+          "costByn": 0.02
+        },
+        {
+          "date": "17.12",
+          "place": "Брест",
+          "costByn": 17.47,
+          "socFrom": 40,
+          "socTo": 90
+        }
+      ],
+      "totalByn": 17.49,
+      "equivalentLiters": 6.38,
+      "pricePerLiterByn": 2.74
+    },
+    "fuelTotalLiters": 423.54,
+    "avgConsumptionLPer100Km": 9.29,
+    "note": "от полного бака перед границей 3.12 до полного бака в Бресте 17.12"
+  },
   "checkpoints": [
     {
       "time": "2026-12-03T04:30:00+01:00",
