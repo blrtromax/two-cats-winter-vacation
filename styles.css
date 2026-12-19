@@ -758,7 +758,13 @@ footer {
   left: 0;
   background: #faf6ee;
   background-clip: border-box;
-  box-shadow: 10px 0 0 #faf6ee, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
+  box-shadow: 22px 0 0 #faf6ee, 24px 0 10px -8px rgba(28, 25, 21, 0.22);
+  font-size: 0.92rem;
+  letter-spacing: 0;
+  color: var(--ink);
+  font-weight: 500;
+  overflow: visible;
+  white-space: nowrap;
 }
 
 .exp-sticky {
@@ -771,7 +777,18 @@ footer {
   min-width: 8.4rem;
   max-width: 11.2rem;
   text-align: left;
-  box-shadow: 10px 0 0 #fffdf8, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
+  box-shadow: 22px 0 0 #fffdf8, 24px 0 10px -8px rgba(28, 25, 21, 0.22);
+}
+
+.exp-sticky::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 22px;
+  height: 100%;
+  background: inherit;
+  pointer-events: none;
 }
 
 .exp-table tbody th.exp-sticky,
@@ -869,7 +886,7 @@ footer {
   background: #eef3ef;
   background-clip: border-box;
   z-index: 5;
-  box-shadow: 10px 0 0 #eef3ef, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
+  box-shadow: 22px 0 0 #eef3ef, 24px 0 10px -8px rgba(28, 25, 21, 0.22);
 }
 
 .exp-hint {
@@ -1052,6 +1069,11 @@ body.exp-sheet-open {
     min-width: 7.4rem;
     max-width: 9.2rem;
     font-size: 0.82rem;
+  }
+
+  .exp-table thead th.exp-sticky {
+    font-size: 0.86rem;
+    letter-spacing: 0;
   }
 
   .exp-table th,
