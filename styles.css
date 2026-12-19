@@ -746,24 +746,32 @@ footer {
   font-weight: 500;
 }
 
+.exp-table tbody td,
+.exp-table tfoot td {
+  position: relative;
+  z-index: 0;
+}
+
 .exp-table thead th.exp-sticky {
   text-align: left;
-  z-index: 5;
+  z-index: 6;
   left: 0;
   background: #faf6ee;
+  background-clip: border-box;
+  box-shadow: 10px 0 0 #faf6ee, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
 }
 
 .exp-sticky {
   position: -webkit-sticky;
   position: sticky;
   left: 0;
-  z-index: 3;
-  background: var(--card);
-  min-width: 7.6rem;
-  max-width: 10.5rem;
+  z-index: 4;
+  background: #fffdf8;
+  background-clip: border-box;
+  min-width: 8.4rem;
+  max-width: 11.2rem;
   text-align: left;
-  box-shadow: 4px 0 8px -6px rgba(28, 25, 21, 0.18);
-  background-clip: padding-box;
+  box-shadow: 10px 0 0 #fffdf8, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
 }
 
 .exp-table tbody th.exp-sticky,
@@ -859,7 +867,9 @@ footer {
 
 .exp-foot-row .exp-sticky {
   background: #eef3ef;
-  z-index: 4;
+  background-clip: border-box;
+  z-index: 5;
+  box-shadow: 10px 0 0 #eef3ef, 12px 0 10px -8px rgba(28, 25, 21, 0.22);
 }
 
 .exp-hint {
@@ -1039,8 +1049,8 @@ body.exp-sheet-open {
 
 @media (max-width: 640px) {
   .exp-sticky {
-    min-width: 6.6rem;
-    max-width: 8.4rem;
+    min-width: 7.4rem;
+    max-width: 9.2rem;
     font-size: 0.82rem;
   }
 
