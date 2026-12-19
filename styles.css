@@ -722,6 +722,7 @@ footer {
   min-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
+  overflow: visible;
 }
 
 .exp-table th,
@@ -747,19 +748,22 @@ footer {
 
 .exp-table thead th.exp-sticky {
   text-align: left;
-  z-index: 3;
+  z-index: 5;
   left: 0;
+  background: #faf6ee;
 }
 
 .exp-sticky {
+  position: -webkit-sticky;
   position: sticky;
   left: 0;
-  z-index: 1;
+  z-index: 3;
   background: var(--card);
   min-width: 7.6rem;
   max-width: 10.5rem;
   text-align: left;
   box-shadow: 4px 0 8px -6px rgba(28, 25, 21, 0.18);
+  background-clip: padding-box;
 }
 
 .exp-table tbody th.exp-sticky,
@@ -855,6 +859,7 @@ footer {
 
 .exp-foot-row .exp-sticky {
   background: #eef3ef;
+  z-index: 4;
 }
 
 .exp-hint {
