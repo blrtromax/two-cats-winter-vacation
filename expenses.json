@@ -1003,16 +1003,16 @@
     {
       "date": "2026-12-15",
       "category": "Проезд",
-      "amount": 216.15,
+      "amount": 78.35,
       "currency": "BYN",
       "payee": "",
-      "comment": "49.49 литра из Вроцлава на Сленжу, по 5.65 zl",
+      "comment": "49.49 литра из Вроцлава на Сленжу, по 5.65 zl, 134.11 - ушли в учет нашего долга Максу П",
       "account": "BSB MC virtual"
     },
     {
       "date": "2026-12-15",
       "category": "Кафе и рестораны",
-      "amount": 56.43,
+      "amount": 55.48,
       "currency": "BYN",
       "payee": "",
       "comment": "Обед на спуске с горы",
@@ -1021,7 +1021,7 @@
     {
       "date": "2026-12-15",
       "category": "Кафе и рестораны",
-      "amount": 36.33,
+      "amount": 35.71,
       "currency": "BYN",
       "payee": "",
       "comment": "Глинтвейн на ярмарке HUTA",
@@ -1048,7 +1048,7 @@
     {
       "date": "2026-12-16",
       "category": "Кафе и рестораны",
-      "amount": 19.72,
+      "amount": 25.45,
       "currency": "BYN",
       "payee": "",
       "comment": "Кофе по дороге из Вроцлава до Варшавы",
@@ -1057,7 +1057,7 @@
     {
       "date": "2026-12-16",
       "category": "Проезд",
-      "amount": 37.98,
+      "amount": 37.45,
       "currency": "BYN",
       "payee": "",
       "comment": "8.88 литра по 5.62 по дороге до Тересполя",
@@ -1066,11 +1066,47 @@
     {
       "date": "2026-12-16",
       "category": "Проезд",
-      "amount": 22.87,
+      "amount": 22.41,
       "currency": "BYN",
       "payee": "",
       "comment": "5.03 литра по 5.88 по дороге до Тересполя",
       "account": "BSB MC virtual"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Проезд",
+      "amount": 2,
+      "currency": "BYN",
+      "payee": "BLR PUNKT PROPUSKA \"BREST\"",
+      "comment": "Дезинфекция авто при въезде в РБ",
+      "account": "Prior общий с Катей"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Voyah free 318 / Зарядка",
+      "amount": 0.09,
+      "currency": "BYN",
+      "payee": "",
+      "comment": "Заряжаем машину по приезду",
+      "account": "Альфа-Банк"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Voyah free 318 / Зарядка",
+      "amount": 17.38,
+      "currency": "BYN",
+      "payee": "MP BELORUSNEFT NEW",
+      "comment": "С 40 до 90 процентов",
+      "account": "Альфа-Банк"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Проезд",
+      "amount": 127.6,
+      "currency": "BYN",
+      "payee": "AZS N28",
+      "comment": "50.22 литра в Бресте на а100 возле короны",
+      "account": "Альфа-Банк"
     }
   ]
 }

@@ -356,7 +356,7 @@
     buildTable(model);
     wireSheet(model);
 
-    var expected = { BYN: 3250.57, EUR: 1529.18, CZK: 2096.0, PLN: 460.0 };
+    var expected = { BYN: 3263.01, EUR: 1529.18, CZK: 2096.0, PLN: 460.0 };
     Object.keys(expected).forEach(function (c) {
       if (Math.abs((model.grand[c] || 0) - expected[c]) > 0.001) {
         console.warn("Expense total mismatch", c, model.grand[c], expected[c]);
@@ -364,7 +364,9 @@
     });
   }
 
-  fetch("expenses.json")
+  var EXPENSES_VERSION = "20261220a";
+
+  fetch("expenses.json?v=" + EXPENSES_VERSION, { cache: "no-cache" })
     .then(function (r) {
       if (!r.ok) throw new Error("expenses.json " + r.status);
       return r.json();
